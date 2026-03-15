@@ -1,0 +1,26 @@
+{
+  "name": "up-bank-cli",
+  "version": "0.1.0",
+  "description": "CLI for the Up Banking API — accounts, transactions, and balances",
+  "bin": {
+    "up-bank": "./src/index.ts"
+  },
+  "type": "module",
+  "files": [
+    "src"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/deanmikan/up-bank-cli"
+  },
+  "keywords": [
+    "up-bank",
+    "banking",
+    "finance",
+    "cli"
+  ],
+  "engines": {
+    "bun": ">=1.0.0"
+  }
+}
